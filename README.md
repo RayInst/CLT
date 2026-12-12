@@ -32,6 +32,17 @@
 - **核心硬件（必需）**：**定制同轴激光追踪装置**（内置同轴分光结构、850nm 窄带高速红外相机及 LaserDock / LaserCube 激光控制链路）
 - **追踪目标**：850nm 红外目标（850nm 红外 LED 发光标靶或配合 850nm 补光的反光球）
 
+### 版本功能与限制对比
+
+| 功能 / 限制项 | 试用版（未激活） | 标准版（Standard） | 专业版（Pro） | 豪华版（Deluxe） |
+| :--- | :--- | :--- | :--- | :--- |
+| **单次运行时长** | 限时 30 分钟 / 次 | 不限时 | 不限时 | 不限时 |
+| **最大并发机位实例** | 1 套机位 | 1 套机位 | 2 套机位 | 4 套机位（支持定制） |
+| **单通道同时出光目标** | 限 1 个目标 | 不限目标数 | 不限目标数 | 不限目标数 |
+| **核心视觉 / 9 点精标 / 安全区** | 完整支持 | 完整支持 | 完整支持 | 完整支持 |
+| **多机监视墙同屏协同** | 单路预览 | 单路预览 | 双路同屏监看 | 4 路全景同屏监看 |
+| **授权方式** | 免激活开箱体验 | 在线激活 / 离线文件 / 换机 | 在线激活 / 离线文件 / 换机 | 在线激活 / 离线文件 / 换机 |
+
 ---
 
 ## English Overview
@@ -58,3 +69,14 @@ Download either package from [Releases](https://github.com/RayInst/CLT/releases/
 - **OS**: Windows 10 / Windows 11 (64-bit)
 - **Required Hardware**: **Custom Coaxial Laser Tracking Device** (integrated coaxial dichroic optics, high-FPS 850nm narrow-bandpass IR camera module, and LaserDock USB / LaserCube Network controller)
 - **Tracking Target**: 850nm infrared targets (850nm IR LED emitter or retro-reflective sphere with 850nm illumination)
+
+### Edition Feature & Limit Comparison
+
+| Feature / Limit | Trial (Free) | Standard | Pro | Deluxe |
+| :--- | :--- | :--- | :--- | :--- |
+| **Session Runtime** | 30 min / session | Unlimited | Unlimited | Unlimited |
+| **Max Concurrent Instances** | 1 instance | 1 instance | 2 instances | 4 instances (customizable) |
+| **Max Live Targets / Channel** | Max 1 target | Unlimited | Unlimited | Unlimited |
+| **Core Vision / 9-Pt / Safety Zone** | Full | Full | Full | Full |
+| **Multi-Instance Wall** | Single view | Single view | 2-channel wall | 4-channel wall |
+| **Activation & Transfer** | No key required | Online / Offline / Transfer | Online / Offline / Transfer | Online / Offline / Transfer |
