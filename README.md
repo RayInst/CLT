@@ -9,7 +9,9 @@
 
 ## 中文简介
 
-**CLT（Coaxial Laser Tracker）** 是一款面向舞台互动、沉浸式展陈与精密光学追踪场景打造的**高速红外目标激光追踪工作站**。软件专为同轴二色镜光学结构设计，配合高速红外相机与 LaserDock / LaserCube 激光控制卡，实现低延迟、高精度的实时视觉识别与激光闭环跟随。
+> **⚠️ 硬件配套声明**：**CLT** 为**定制同轴激光追踪装置的专属配套控制软件**，**必须配合我们定制的同轴追踪硬件装置**（集成精密同轴分光光学模组、高速 850nm 红外相机与激光控制单元）以及 **850nm 红外目标/发光标靶** 方可正常工作；不支持脱离专用追踪装置单独使用。
+
+**CLT（Coaxial Laser Tracker）** 是一款面向舞台互动、沉浸式展陈与精密光学追踪场景打造的**高速红外目标激光追踪工作站**，专为配套定制同轴光学追踪装置设计，实现低延迟、高精度的实时视觉识别与激光闭环跟随。
 
 ### 核心特性
 - **200 FPS 高速视觉追踪与超低延迟跟随**：原生高帧率采集与极低延迟激光缓冲调度，配合运动速度预测补偿，高速移动目标依然紧贴跟随、不拖尾不滞后。
@@ -25,16 +27,18 @@
 1. **标准安装版** (`CLT_Tracker_Setup_v1.0.0.exe`)：双击按向导安装，支持创建桌面快捷方式与开始菜单入口，内置中/英双语快速上手指南。
 2. **绿色便携版** (`CLT_Tracker_Portable_v1.0.0.zip`)：解压至任意目录，直接双击 `clt.exe` 运行，无需安装，内置中/英双语快速上手指南。
 
-### 系统要求
+### 系统与硬件要求
 - **操作系统**：Windows 10 / Windows 11（64 位）
-- **相机**：支持 UVC 的高速 850nm 红外工业相机（需配合 850nm 红外窄带滤光片与 850nm 红外目标/光源）
-- **激光设备**：LaserDock（USB）或 LaserCube（网络）
+- **核心硬件（必需）**：**定制同轴激光追踪装置**（内置同轴分光结构、850nm 窄带高速红外相机及 LaserDock / LaserCube 激光控制链路）
+- **追踪目标**：850nm 红外目标（850nm 红外 LED 发光标靶或配合 850nm 补光的反光球）
 
 ---
 
 ## English Overview
 
-**CLT (Coaxial Laser Tracker)** is a real-time **high-speed infrared target laser tracking workstation** designed for live stages, interactive installations, and coaxial dichroic mirror optical rigs. Paired with high-FPS UVC infrared cameras and LaserDock / LaserCube controllers, CLT delivers responsive, low-latency visual tracking and crisp laser projection.
+> **⚠️ Dedicated Hardware Required**: **CLT** is the companion workstation software for our **custom coaxial laser tracking hardware unit**. It **must be used with the dedicated custom coaxial tracking device** (integrated coaxial dichroic optical assembly, high-speed 850nm infrared camera module, and laser controller) together with **850nm IR targets**. Standalone operation without the dedicated tracking device is not supported.
+
+**CLT (Coaxial Laser Tracker)** is a real-time **high-speed infrared target laser tracking workstation** built specifically for our custom coaxial optical tracking rigs, delivering responsive, low-latency visual tracking and crisp laser projection for live stages and interactive installations.
 
 ### Key Highlights
 - **200 FPS Vision & Ultra-Low-Latency Laser Output**: Native high-frame-rate capture combined with minimal-latency laser streaming and motion lead compensation keeps beams tightly locked even on fast-moving targets.
@@ -50,7 +54,7 @@ Download either package from [Releases](https://github.com/RayInst/CLT/releases/
 1. **Windows Installer** (`CLT_Tracker_Setup_v1.0.0.exe`): Guided setup with optional desktop shortcut and bundled Chinese/English quick-start guides.
 2. **Portable Archive** (`CLT_Tracker_Portable_v1.0.0.zip`): Extract anywhere and launch `clt.exe` directly; includes bundled Chinese/English quick-start guides.
 
-### System Requirements
+### System & Hardware Requirements
 - **OS**: Windows 10 / Windows 11 (64-bit)
-- **Camera**: High-FPS UVC 850nm infrared camera (with 850nm narrow-bandpass filter and 850nm IR targets/markers)
-- **Laser Hardware**: LaserDock (USB) or LaserCube (Network)
+- **Required Hardware**: **Custom Coaxial Laser Tracking Device** (integrated coaxial dichroic optics, high-FPS 850nm narrow-bandpass IR camera module, and LaserDock USB / LaserCube Network controller)
+- **Tracking Target**: 850nm infrared targets (850nm IR LED emitter or retro-reflective sphere with 850nm illumination)
